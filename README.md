@@ -26,6 +26,19 @@ patterns relate -i 3 -r 5
 
 ## 安装
 
+### 1. 安装 DuckDB
+
+本系统需要提前安装 [DuckDB](https://duckdb.org/install)。
+
+在 macOS 上可以使用 Homebrew 安装：
+```bash
+brew install duckdb
+```
+
+在其他系统上，请参考 [DuckDB 安装指南](https://duckdb.org/install)。
+
+### 2. 编译本项目
+
 ```bash
 go build -o patterns .
 ```
